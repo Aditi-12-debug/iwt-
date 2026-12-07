@@ -1,0 +1,13 @@
+This is a basic, static HTML5 e-commerce product showcase page ("Tech Store") designed to pair with an external stylesheet (style1.css).
+
+Tech & Styling: Uses semantic layout tags (<header>, <main>, <footer>) and class-based <div> containers (.product-container, .product-card) intended for CSS Flexbox or Grid layout. Relies on Unicode emojis (💻, 🎧, ⌨️) instead of image files.
+
+Key Sections:
+
+Header: Displays the store title and tagline.
+
+Product Grid (<main>): Features three product cards—Gaming Laptop (₹65,000), Wireless Headphones (₹2,500), and Mechanical Keyboard (₹3,000)—each with an icon, description, INR price, and a "Buy Now" <button>.
+
+Footer: Displays a 2026 copyright notice.
+
+Limitation: Purely a visual skeleton—style1.css is not included in the snippet, and the "Buy Now" buttons have no JavaScript or link targets attached.
