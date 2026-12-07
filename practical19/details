@@ -1,0 +1,30 @@
+1. Experiment Number
+Experiment No. 19
+
+2. Aim
+To design and develop a responsive Travel Blog Webpage ("Wanderlust Diaries") using HTML5, Bootstrap 5 grid and card components, Google Fonts, and internal CSS styling.
+
+3. Objective
+Build a responsive two-column blog layout (main feed + sidebar) using Bootstrap 5 (container, row, col-lg-8, col-lg-4, card).
+
+Implement a sticky collapsible navigation bar (navbar-expand-lg, sticky-top) and a full-width hero banner with a linear-gradient background overlay.
+
+Combine Bootstrap utility classes with internal CSS (<style>) transitions, hover effects, and @media queries for mobile responsiveness.
+
+4. Theory
+Bootstrap 5 provides a mobile-first 12-column Flexbox grid system and pre-styled UI components (navbar, card, badge, btn) that accelerate responsive web design. Pairing Bootstrap's structural classes with custom Internal CSS (for background overlays, hover animations, and media queries) and Google Fonts (Poppins) creates a polished, editorial layout across desktop and mobile viewports.
+
+5. Algorithm
+Start and initialize the HTML5 boilerplate with UTF-8 encoding, responsive viewport meta tag, Bootstrap 5 CSS CDN, and Google Fonts (Poppins).
+
+Internal CSS (<style>): Define custom styles for the hero gradient banner, .blog-card hover elevation, sidebar category links, newsletter/footer backgrounds, and mobile @media typography.
+
+Navbar & Hero: Create a sticky collapsible <nav> bar with section links (#blogs, #categories, #about, #newsletter) above a full-width .hero banner.
+
+Blog Feed & Sidebar (#blogs, #categories):
+
+Main Column (col-lg-8): Add a horizontal featured post card and a 2x2 grid (col-md-6) of 4 destination blog cards with category badges.
+
+Sidebar (col-lg-4): Add three cards displaying the blog bio, post-count category links, and popular destinations.
+
+About, Newsletter & Footer (#about, #newsletter): Add a two-column story section, a validated email subscription form, a dark <footer>, and the Bootstrap 5 JS bundle, then Stop.
