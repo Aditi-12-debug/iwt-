@@ -1,0 +1,15 @@
+This is a pure HTML5 Online Learning Portal for Chitkara University, built with semantic tags and zero CSS or JavaScript.
+
+Head & SEO: Includes responsive viewport/SEO <meta> tags and an inline SVG graduation cap (🎓) favicon.
+
+Header & Nav: Displays university branding and accessible (aria-label) internal anchor links jumping to 5 sections.
+
+Main Sections:
+
+Home (#home): Portal welcome message and a link to courses.
+
+Courses (#courses): <article> blocks outlining BCA and MCA programmes with <ul> subject lists.
+
+Curriculum (#curriculum): A <table> summarizing Introduction to Web Technologies alongside a 6-module <ol> syllabus.
+
+Guidelines & Contact (#guidelines & #contact): Campus conduct rules with an external PDF policy link, plus the Rajpura, Punjab campus <address> and university website links.
