@@ -1,0 +1,15 @@
+Tech & Styling: Uses semantic elements (<header>, <nav>, <main>, <section>, <article>, <footer>), SEO <meta> tags, an inline SVG graduation cap favicon, and <hr> dividers for structure. Contains one inline JavaScript scrollIntoView() call on the dashboard CTA button.
+
+Key Sections:
+
+Header & Nav: Pipe-separated anchor links jumping to 8 page sections.
+
+Home & Dashboard: Welcome text and quick-navigation list with a scroll button.
+
+Forms (Login, Registration, Feedback): Three distinct <fieldset>-grouped forms featuring native HTML5 validation (required, minlength, type="email", type="date").
+
+Academics & Announcements: A structured <table> for programme details (B.Tech CSE, 2026–2027), an <ol> of 5 subjects, and <article> blocks for notices.
+
+Contact & Footer: An <address> block (Rajpura, Punjab), an external link to Chitkara University, and a "Back to Top" anchor.
+
+Limitation: Unstyled (relies on raw browser appearance) and static—all three forms point to action="#" with no backend to process submissions.
