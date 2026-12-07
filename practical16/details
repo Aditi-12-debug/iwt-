@@ -1,0 +1,28 @@
+. Experiment Number
+Experiment No. 16
+
+2. Aim
+To design an informational webpage for Chitkara University's Computer Science Engineering (CSE) Course using HTML5 tables, ordered/unordered/nested lists, and semantic layout elements.
+
+3. Objective
+Structure tabular course and specialization data using <table>, <tr>, <th>, and <td>.
+
+Organize hierarchical subjects and career paths using ordered (<ol>), unordered (<ul>), and nested lists.
+
+Divide content into navigable sections (<header>, <nav>, <section>, <aside>, <footer>) with internal anchor links and target="_blank" external links.
+
+4. Theory
+HTML Lists and Tables organize complex academic data clearly without CSS. Ordered lists (<ol>) present ranked or sequential items, while nested unordered lists (<ul> inside <li>) represent sub-topics hierarchically. HTML <table> elements arrange multi-attribute records (such as degree duration and specializations) into rows (<tr>) and columns (<th>, <td>), supported by semantic sectioning tags (<nav>, <section>, <aside>).
+
+5. Algorithm
+Start and initialize the HTML5 boilerplate with UTF-8 encoding, responsive viewport meta tag, and page title.
+
+Header & Nav: Display the department/university titles in <header> and internal anchor links (#home, #about, #subjects, #specializations, #career, #contact) in <nav>.
+
+Home & About (#home, #about): Add an introduction with an external link, followed by a bordered <table> listing 5 course particulars (University, Department, Degree, Duration, Type).
+
+Subjects & Specializations (#subjects, #specializations): Create an <ol> of core learning areas, a nested <ul> of technical topics, and a 7-row <table> of CSE specializations.
+
+Career, Resources & Contact (#career, <aside>, #contact): List 6 career roles in an <ol>, external brochure/learning links in <aside>, and campus address details in <section id="contact">.
+
+Footer: Add a 2026 copyright notice inside <footer>, then Stop.
