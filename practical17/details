@@ -1,0 +1,32 @@
+1. Experiment Number
+Experiment No. 17
+
+2. Aim
+To design and develop a responsive E-Commerce Price Comparison Web Application ("PricePeek") using HTML5, Bootstrap 5, custom CSS (css/style6.css), and JavaScript (js/script.js).
+
+3. Objective
+Build a responsive grid layout and collapsible navigation bar using Bootstrap 5 (container, row, col-*, navbar-expand-lg).
+
+Configure advanced SEO metadata, Open Graph social tags, Google Fonts (DM Sans, Outfit), and Schema.org JSON-LD structured data.
+
+Create interactive UI hooks (#searchInput, #sortSelect, #storeFilter, #productContainer, #newsletterForm) for dynamic DOM manipulation and live filtering via JavaScript.
+
+4. Theory
+Modern web applications combine Semantic HTML5 with Bootstrap 5's 12-column responsive grid to ensure seamless rendering across mobile, tablet, and desktop screens. Using data-* attributes (data-search, data-category) and unique element IDs allows external JavaScript (js/script.js) to dynamically inject product cards, filter results by store or category, sort prices, and handle form submissions without reloading the page.
+
+5. Algorithm
+Start and initialize the HTML5 boilerplate with SEO <meta> tags, Open Graph tags, Google Fonts, Bootstrap 5 CSS, custom CSS (css/style6.css), and JSON-LD structured data.
+
+Header & Navbar: Create a responsive Bootstrap navbar with brand logo, collapsible mobile toggle, section links, and a CTA button.
+
+Hero & Search (#home, #search): Display a two-column hero banner (col-lg-6) with platform stats, followed by a search bar (#searchInput) and .quick-search buttons.
+
+Categories & Product Comparison (#categories, #products):
+
+Add 4 interactive category cards (Fashion, Beauty, Footwear, Accessories) using data-category.
+
+Add sorting (#sortSelect) and store-filtering (#storeFilter) dropdowns above #productContainer for dynamic JavaScript rendering.
+
+Benefits, Stores & Newsletter (#about, #stores): Add a 3-column benefits grid, a 10-store partner grid, and a validated #newsletterForm with an aria-live="polite" status message.
+
+Footer & Scripts: Add a 4-column <footer>, load Bootstrap 5 JS bundle and js/script.js, then Stop.
