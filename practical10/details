@@ -1,0 +1,28 @@
+1. Experiment Number
+Experiment No. 10
+
+2. Aim
+To design a multi-section Gaming Discovery webpage ("GameVerse") using semantic HTML5 elements and external CSS (style5.css).
+
+3. Objective
+Implement semantic HTML5 layout tags (<header>, <nav>, <main>, <section>, <article>, <footer>).
+
+Build card-based containers (.game-container, .category-container) for media and text.
+
+Link external CSS (style5.css), SEO <meta> tags, and internal/external hyperlinks.
+
+4. Theory
+Semantic HTML5 replaces generic <div> blocks with meaningful tags (<nav>, <section>, <article>) to define webpage structure clearly for browsers and search engines. Linking an External CSS Stylesheet separates visual styling (layouts, colors, cards) from HTML content.
+
+5. Algorithm
+Start and set up the HTML5 boilerplate with UTF-8 encoding, SEO <meta> tags, and <link rel="stylesheet" href="style5.css">.
+
+Header: Create a <nav> bar with the GAMEVERSE logo, internal anchor links, and a CTA button.
+
+Hero (#home): Add a welcome banner with headings, description, buttons, and a featured gaming image.
+
+Games Grid (#games): Create 7 <article class="game-card"> items (Roblox, GTA VI, God of War, Valorant, Minecraft, Fortnite, BGMI) with images, genre tags, descriptions, and target="_blank" links.
+
+Categories & About (#categories, #about): Add 4 .category-card blocks with icons and a platform overview section.
+
+Footer: Add branding and a 2026 copyright notice, then Stop.
