@@ -1,0 +1,163 @@
+PRACTICAL NO.: 02
+
+SUBJECT: Introduction to Web Technologies (IWT)
+
+TITLE: Design and Development of a Personal Student Profile Webpage Using HTML5 and CSS3
+
+1. AIM:
+
+To design and develop a personal student profile webpage using HTML5 and CSS3, presenting information about educational qualifications, interests, technical skills, projects, personal qualities, and contact details in a structured format.
+
+2. PROBLEM STATEMENT:
+
+To create a personal portfolio webpage for a Computer Science Engineering student that showcases academic background, technical abilities, interests, projects, and personal qualities using appropriate HTML5 semantic elements and CSS styling.
+
+3. DESCRIPTION:
+
+This practical demonstrates the development of a personal student portfolio webpage.
+
+The webpage is organised into different sections to present student information systematically.
+
+The following sections are included:
+
+A. HEADER:
+- Student Name
+- Academic Programme
+- University Name
+
+B. NAVIGATION BAR:
+- About
+- Education
+- Interests
+- Skills
+- Projects
+- Qualities
+
+C. ABOUT ME:
+Provides a brief introduction describing the student's academic background, interest in programming, exploration of technologies, and approach towards continuous learning.
+
+D. EDUCATIONAL QUALIFICATIONS:
+- Bachelor of Technology (B.Tech)
+- Computer Science Engineering
+- Chitkara University, Punjab
+- Current Semester: First Semester
+
+E. PERSONAL INTERESTS:
+- Programming and Problem-Solving
+- Web Development
+- Exploring New Technologies
+- Reading Books
+- Learning New Concepts
+
+F. TECHNICAL SKILLS:
+- C Programming
+- Loops, Arrays and Functions
+- HTML5
+- CSS Fundamentals
+- Visual Studio Code
+- Git and GitHub Fundamentals
+
+G. PROJECTS AND PRACTICE WORK:
+- Student Registration Portal
+- College Department Webpage
+- C Programming Practice
+
+H. PERSONAL QUALITIES:
+- Curiosity and willingness to learn
+- Consistency
+- Creativity
+- Problem-Solving
+- Self-Motivation
+
+I. CONTACT SECTION:
+Provides an email hyperlink that allows visitors to contact the student.
+
+4. HTML5 CONCEPTS AND ELEMENTS USED:
+
+- <!DOCTYPE html>: Declares the document as an HTML5 document.
+- <html>: Defines the root element.
+- <head>: Contains webpage metadata and external stylesheet references.
+- <meta charset="UTF-8">: Specifies character encoding.
+- <meta name="viewport">: Configures the viewport for different screen sizes.
+- <title>: Defines the webpage title.
+- <link>: Connects the external CSS stylesheet.
+- <body>: Contains the visible webpage content.
+- <header>: Defines the introductory section.
+- <nav>: Creates the navigation bar.
+- <main>: Contains the main webpage content.
+- <section>: Divides the webpage into meaningful sections.
+- <div>: Groups related content.
+- <h1>, <h2>, <h3>: Define headings at different levels.
+- <p>: Displays paragraphs.
+- <ul> and <li>: Create unordered lists.
+- <a>: Creates hyperlinks.
+- <strong>: Highlights important text.
+- <footer>: Defines the footer section.
+
+5. HTML ATTRIBUTES USED:
+
+- lang: Specifies the document language.
+- charset: Defines character encoding.
+- name: Specifies metadata names.
+- content: Provides metadata values.
+- href: Specifies hyperlink destinations.
+- rel: Defines the relationship between the HTML document and the external stylesheet.
+- id: Identifies individual sections.
+- class: Assigns classes to elements for CSS styling.
+
+6. CSS CONCEPTS IMPLEMENTED:
+
+An external CSS file named style.css is linked to the HTML document.
+
+The following CSS classes are provided for styling:
+
+- intro
+- card
+- skill-container
+- skill-card
+- project-card
+- contact-button
+
+The actual visual styling and CSS properties are defined in the external stylesheet.
+
+7. FUNCTIONALITIES IMPLEMENTED:
+
+- Displays personal and academic information.
+- Provides internal navigation links to different webpage sections.
+- Presents educational qualifications.
+- Displays personal interests using unordered lists.
+- Organises technical skills into separate categories.
+- Showcases projects and programming practice work.
+- Displays personal qualities.
+- Provides an email contact link using the mailto protocol.
+- Uses an external CSS stylesheet for webpage styling.
+
+8. SOFTWARE REQUIREMENTS:
+
+- Operating System: Windows
+- Code Editor: Visual Studio Code
+- Web Browser: Google Chrome / Microsoft Edge
+- Technologies Used: HTML5 and CSS3
+
+9. OUTPUT:
+
+A personal student portfolio webpage containing sections for personal introduction, educational qualifications, interests, technical skills, projects, personal qualities, and contact information.
+
+10. RESULT:
+
+Successfully designed and developed a personal student profile webpage using HTML5 and an external CSS stylesheet. The practical demonstrates the implementation of semantic HTML elements, hyperlinks, navigation, lists, content organisation, and external CSS integration.
+
+11. SCREENSHOTS / OUTPUT:
+
+The screenshots of the developed Student Profile Webpage are stored in the screenshots folder.
+
+Suggested screenshots:
+1. Homepage displaying the student name and navigation bar.
+2. About Me and Educational Qualifications sections.
+3. Interests and Technical Skills sections.
+4. Projects and Personal Qualities sections.
+5. Contact section and footer.
+
+Folder Name: screenshots/
+
+Image Format: PNG
