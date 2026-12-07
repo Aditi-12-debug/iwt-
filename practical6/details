@@ -1,0 +1,11 @@
+This is a beginner pure HTML5 Personal Profile webpage built without any CSS or JavaScript, focusing on core text-formatting tags and hyperlinks.
+
+Tech & Formatting: Demonstrates inline HTML text-styling elements—<b>, <strong>, <i>, <em>, <mark> (highlighted text), <u> (underlined text), and <small>—alongside <br> line breaks.
+
+Key Sections:
+
+Bio Sections: Uses <h1> and <h2> headings with <p> blocks covering About Me (Aditi, CSE student), Education, Hobbies, and Interests.
+
+Useful Websites: Lists external links (<a>) to Google, GitHub, and W3Schools, each configured with target="_blank" to open in a new tab.
+
+Footer: Separated by an <hr> line with a 2026 copyright notice.
