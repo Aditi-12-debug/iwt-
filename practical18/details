@@ -1,0 +1,28 @@
+1. Experiment Number
+Experiment No. 07 (adjust to match your lab manual)
+
+2. Aim
+To design a multimedia webpage for Chitkara University Campus Events using HTML5 audio, video, <iframe> embeds, and internal CSS Flexbox layouts.
+
+3. Objective
+Embed native multimedia content using HTML5 <audio> and <video> tags with <source> and controls attributes.
+
+Embed external video content using <iframe> (allowfullscreen) and external social links (target="_blank").
+
+Style responsive image galleries and event cards using internal CSS (<style>) and Flexbox (display: flex, flex-wrap: wrap).
+
+4. Theory
+HTML5 Multimedia allows native playback of audio (<audio>) and video (<video>) directly in the browser without third-party plugins, using controls for playback UI and poster for video thumbnails. External media (like YouTube videos) is embedded via <iframe>. Combined with Internal CSS Flexbox (.gallery), images and cards automatically wrap and align across different screen sizes.
+
+5. Algorithm
+Start and initialize the HTML5 boilerplate with UTF-8 encoding, viewport meta tag, and page title.
+
+Internal CSS (<style>): Define styles for the body, dark-red header (#8b0000), navigation bar with :hover effects, Flexbox .gallery containers, .event cards, and video sizing.
+
+Header & Nav: Add the university banner in <header> and internal anchor links (#home, #events, #gallery, #audio, #video, #contact) in <nav>.
+
+Home, Events & Gallery (#home, #events, #gallery): Display the campus introduction, 3 .event cards, and a 3-image photo gallery inside .gallery Flexbox wrappers.
+
+Multimedia (#audio, #video): Embed an MP3 player (<audio controls>), a YouTube <iframe>, and an MP4 <video controls poster="..."> player.
+
+Contact & Footer (#contact, <footer>): Add external links to Chitkara University's website, Instagram, and YouTube, followed by a 2026 copyright footer, then Stop.
