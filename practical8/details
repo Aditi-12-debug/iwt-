@@ -1,0 +1,13 @@
+This is a static HTML5 News Portal ("Hindustan Times") student project built to pair with an external stylesheet (style3.css).
+
+Tech & Structure: Uses semantic HTML5 layout elements (<header>, <nav>, <main>, <section>, <article>, <aside>, <footer>) with class hooks (.main-content, .left-content, .sidebar, .news-grid) structured for a two-column dashboard layout.
+
+Key Sections:
+
+Header, Nav & Ticker: Brand masthead, 6 category anchor links, and a .breaking-news banner.
+
+Main Feed (.left-content): Features a hero .featured-news card (Sheikh Hasina story) above a 4-card .news-grid (Politics, Delhi, Hyderabad, Chandigarh), complete with external images, category tags, and target="_blank" links to Hindustan Times.
+
+Sidebar (<aside>): Lists 4 numbered .trending-item headlines and a call-to-action box.
+
+Around the World & Footer: Includes two .world-card summaries and a 2026 student project disclaimer in the footer
