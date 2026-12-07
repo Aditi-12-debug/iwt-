@@ -1,0 +1,13 @@
+This is a static HTML5 & CSS3 College Student Portal demonstrating all three CSS implementation methods (external, internal, and inline).
+
+Tech & Styling: Combines an external stylesheet (style.css), an internal <style> block (demonstrating element, .class, #id, and :hover selectors), and inline style="..." attributes on the header, tagline, and footer.
+
+Key Sections:
+
+Header & Nav: Dark navy banner (#172554) with internal anchor links to 4 sections (#home, #courses, #about, #contact).
+
+Home (#home): A light-blue #welcome box featuring centered intro text and a bold green tagline.
+
+Courses (#courses): Wraps three <article class="course"> blocks (Computer Science, Information Technology, Business Administration) inside .course-container for layout styling via style.css.
+
+About, Contact & Footer: Centered descriptions listing the college overview, contact details (Rajpura, Punjab), and a 2026 copyright footer.
