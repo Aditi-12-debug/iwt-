@@ -1,0 +1,109 @@
+PRACTICAL NO.: 01
+
+SUBJECT: Introduction to Web Technologies (IWT)
+
+TITLE: Design and Development of a Student Registration Portal Using HTML5
+
+1. AIM:
+To design and develop a Student Registration Portal for Chitkara University using HTML5, incorporating various form elements and input types to collect students' personal, academic, account, and interest-related information.
+
+2. PROBLEM STATEMENT:
+To create an HTML5-based student registration form that allows students to enter their personal details, academic qualifications, areas of interest, and account information through an organised and user-friendly interface.
+
+3. DESCRIPTION:
+This practical demonstrates the implementation of an HTML5 Student Registration Portal.
+
+The webpage is divided into different sections to make the registration process organised and easy to understand.
+
+The registration form collects the following information:
+
+A. PERSONAL INFORMATION:
+- Full Name
+- Date of Birth
+- Gender
+- Email Address
+- Mobile Number
+- Residential Address
+
+B. ACADEMIC INFORMATION:
+- Course Selection
+- Current Semester
+- University Roll Number
+- Previous Qualification
+
+C. AREAS OF INTEREST:
+- Programming and Coding
+- Web Development
+- Artificial Intelligence
+- Sports
+- Music and Cultural Activities
+- Other Hobbies and Interests
+
+D. ACCOUNT INFORMATION:
+- Username Creation
+- Password Creation
+- Password Confirmation
+
+E. DECLARATION:
+- Student confirmation regarding the correctness and completeness of the submitted information.
+
+4. HTML5 CONCEPTS AND ELEMENTS USED:
+
+- <!DOCTYPE html>: Declares the document as an HTML5 document.
+- <html>: Defines the root element of the webpage.
+- <head>: Contains metadata and the webpage title.
+- <meta charset="UTF-8">: Specifies character encoding.
+- <meta name="viewport">: Helps configure the webpage viewport for different screen sizes.
+- <title>: Defines the title of the webpage.
+- <header>: Defines the introductory section.
+- <main>: Contains the main content of the webpage.
+- <form>: Creates the student registration form.
+- <fieldset>: Groups related form controls.
+- <legend>: Defines headings for form sections.
+- <label>: Provides descriptions for input fields.
+- <input>: Accepts user information.
+- <textarea>: Allows users to enter multiple lines of text.
+- <select> and <option>: Create dropdown menus.
+- <button>: Creates submit and reset buttons.
+- <footer>: Defines the footer section.
+- <a>: Creates a hyperlink to the official university website.
+- <hr> and <br>: Provide horizontal separation and line breaks.
+
+5. INPUT TYPES AND FORM ATTRIBUTES USED:
+
+Input Types:
+- text
+- date
+- radio
+- email
+- tel
+- checkbox
+- password
+
+Form Attributes:
+- action
+- method
+- type
+- id
+- name
+- value
+- placeholder
+- required
+- pattern
+- minlength
+- rows
+- cols
+- target
+
+6. FUNCTIONALITIES IMPLEMENTED:
+
+- Collection of student personal information.
+- Selection of gender using radio buttons.
+- Email address input using the email input type.
+- Mobile number validation using the pattern attribute.
+- Selection of academic course and semester through dropdown menus.
+- Selection of multiple interests using checkboxes.
+- Collection of account credentials.
+
+
+  
