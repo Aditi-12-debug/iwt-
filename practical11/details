@@ -1,0 +1,26 @@
+1. Experiment Number
+Experiment No. 11
+
+2. Aim
+To design a multi-category online food menu webpage ("Burger King India") using semantic HTML5 sections, card layouts, and an external CSS stylesheet (style2.css).
+
+3. Objective
+Implement semantic HTML5 tags (<header>, <nav>, <main>, <section>, <footer>) with internal anchor links (#burgers, #sides, #beverages, #desserts).
+
+Structure reusable .food-card containers inside .food-container grids with images, dietary tags (.veg, .nonveg), INR prices, and action buttons.
+
+Connect an external stylesheet (style2.css) for layout and visual styling.
+
+4. Theory
+Semantic HTML5 organizes webpage content into logical sections (<nav>, <section>, <footer>), improving readability and navigation. Pairing reusable CSS classes (.food-container, .food-card, .veg, .nonveg) with an External Stylesheet (style2.css) allows consistent card grids, color-coded dietary badges, and responsive styling across multiple menu categories.
+
+5. Algorithm
+Start and initialize the HTML5 document with UTF-8 encoding, responsive viewport meta tag, title, and <link rel="stylesheet" href="style2.css">.
+
+Header & Nav: Create a <header> banner (BURGER KING) and <nav> bar with internal anchor links jumping to each menu category.
+
+Welcome Banner: Add a .welcome introduction block inside <main>.
+
+Menu Sections (#burgers, #sides, #beverages, #desserts): Create four <section> blocks, each containing a .food-container with .food-card items displaying an image, VEG/NON-VEG badge, title, description, INR price, and Order Now button.
+
+Footer: Add brand info and a 2026 project copyright notice, then Stop.
