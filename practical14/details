@@ -1,0 +1,36 @@
+. Experiment Number
+Experiment No. 14 (adjust to match your lab manual)
+
+2. Aim
+To create a structured webpage for the Computer Science Engineering Department using semantic HTML5 elements.
+
+3. Objective
+Understand and implement semantic HTML5 structural tags (<header>, <nav>, <section>, <article>, <aside>, <footer>).
+
+Organize webpage navigation using internal anchor links (#home, #about, #courses, #faculty, #contact).
+
+Present department courses and highlights using unordered lists (<ul>, <li>).
+
+4. Theory
+Semantic HTML5 uses descriptive tags that clearly define the role of each part of a webpage for both browsers and developers. Tags like <header>, <nav>, <section>, <article>, <aside>, and <footer> replace generic <div> elements, creating a clean, logical document outline and improving SEO and accessibility without requiring external CSS.
+
+5. Algorithm
+Start and initialize the HTML5 document structure (<!DOCTYPE html>, <html lang="en">).
+
+Configure <head>: Set UTF-8 encoding, viewport meta tag, and page title.
+
+Header & Navigation: Add the department heading in <header> and internal anchor links in <nav>.
+
+Main Sections (<section> & <article>):
+
+Home (#home): Add department introduction.
+
+About (#about): Use <article> tags to display Vision and Mission statements.
+
+Courses (#courses): List 6 core subjects inside an unordered list (<ul>).
+
+Faculty (#faculty): Add faculty overview inside <article>.
+
+Sidebar & Contact: Add department highlights in <aside> and email/department info in <section id="contact">.
+
+Footer: Display a 2026 copyright notice inside <footer>, then Stop
