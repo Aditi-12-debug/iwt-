@@ -1,0 +1,28 @@
+1. Experiment Number
+Experiment No. 15 (adjust to match your lab manual)
+
+2. Aim
+To design a multi-section editorial explainer webpage ("Understanding India's Delimitation Bill") using semantic HTML5 elements, structured data tables, grid cards, and external CSS (style4.css).
+
+3. Objective
+Organize long-form informational content into navigable sections (#introduction, #bill, #seats, #pros-cons, #debate, #conclusion) using <header>, <nav>, <main>, and <section>.
+
+Present comparative electoral data cleanly using semantic HTML <table> elements (<thead>, <tbody>, <th>, <td>).
+
+Structure multi-column card grids (.proposal-grid, .comparison-container, .consequence-grid) styled via an external stylesheet (style4.css).
+
+4. Theory
+Long-form informational and journalistic webpages rely on Semantic HTML5 to divide complex topics into scannable sections. Combining internal anchor navigation (<nav>), comparative data tables (<table>), and modular CSS grid containers (.proposal-card, .debate-card) linked via an External Stylesheet (style4.css) creates a clear visual hierarchy and separates content from presentation.
+
+5. Algorithm
+Start and set up the HTML5 boilerplate with UTF-8 encoding, responsive viewport meta tag, page title, and <link rel="stylesheet" href="style4.css">.
+
+Header & Nav: Create a <header> masthead (UNDERSTANDING THE DELIMITATION BILL) and <nav> bar linking to 6 internal section IDs.
+
+Hero & Overview (#introduction, #bill): Display an editorial hero banner with an image and CTA, followed by background explanations and historical notes.
+
+Proposals & Seat Tables (#seats): Add a 6-card .proposal-grid and two structured HTML <table> elements comparing current vs. proposed Lok Sabha and State Assembly seats.
+
+Pros/Cons, Debate & Consequences (#pros-cons, #debate): Build a two-column .comparison-container, parliamentary .debate-card highlights, a .voting-box summary, and a 4-card .consequence-grid.
+
+Conclusion, Sources & Footer (#conclusion): Add concluding remarks, external reference links (target="_blank"), and a 2026 educational project <footer>, then Stop.
