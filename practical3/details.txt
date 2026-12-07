@@ -1,0 +1,17 @@
+
+
+Tech & Styling: Uses Bootstrap's grid and UI components alongside the Poppins Google Font and an indigo/slate color theme (#4338ca / #f4f6fb) with rounded cards and hover animations.
+
+Key Sections:
+
+Sticky Navbar: Collapsible mobile menu with anchor links to each page section.
+
+Welcome Hero & Overview: A gradient greeting banner paired with 4 KPI cards (Enrolled Courses, Attendance, Assignments, Semester).
+
+My Courses: A 3-card grid showing enrolled subjects (C Programming, Web Technologies, Engineering Mathematics) with progress bars.
+
+Registration Form: An HTML5-validated course enrollment form with inputs, dropdowns, and checkboxes.
+
+Profile & Announcements: A split layout displaying student details (Aditi Sandal, CSE) alongside timestamped campus notices.
+
+Limitation: It is a static frontend mockup—there is no custom JavaScript or backend connected, so form submissions and the "Edit Profile" button do not save or update data yet.
